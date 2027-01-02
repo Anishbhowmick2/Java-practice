@@ -19,7 +19,4 @@ public class countDigit {
         System.out.println(count);
     }
 
-
-
-
 }
